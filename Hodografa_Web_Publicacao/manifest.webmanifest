@@ -1,0 +1,15 @@
+{
+  "name": "Laboratório Virtual — Hodógrafa de Hamilton",
+  "short_name": "Hodógrafa",
+  "description": "Órbitas keplerianas, hodógrafa, energia e Segunda Lei de Kepler, sem Python e sem dependências.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f6fb",
+  "theme_color": "#14243c",
+  "icons": [
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
