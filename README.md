@@ -1,5 +1,8 @@
 #  Hodógrafa de Hamilton: Laboratório Virtual para Mecânica Orbital
 
+> **Desenvolvimento documentado (17/12/2026)** — A evolução do simulador e da proposta didática é acompanhada no [Plano de desenvolvimento](docs/PLANO_DESENVOLVIMENTO.md), no [Registro de decisões](docs/REGISTRO_DECISOES.md) e nas [Issues do projeto](https://github.com/mateuSHcosta-fisica/hodografa_kepler/issues). As propostas de alteração do artigo não devem ser confundidas com revisões já incorporadas ao Overleaf ou testes concluídos.
+
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1zXxVV2EYAurAkbrpkszD0RScOSWrhPNj#scrollTo=uNUTpi_NbScd)
 [![DOI](https://zenodo.org/badge/1371945276.svg)](https://doi.org/10.5281/zenodo.23436895)
 
