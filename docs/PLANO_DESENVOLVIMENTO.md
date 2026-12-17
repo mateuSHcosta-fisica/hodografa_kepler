@@ -1,5 +1,7 @@
 # Plano de desenvolvimento — Laboratório Virtual da Hodógrafa de Hamilton
 
+> **Prioridade atual (17/12/2026):** seguir o [recorte de submissão nacional](RECORTE_SUBMISSAO.md). Os demais marcos permanecem como expansão futura, sem bloquear a entrega editorial.
+
 **Atualização:** 2026-12-17  
 **Estado:** desenvolvimento científico e pedagógico em andamento  
 **Escopo:** simulador web, notebook de referência, artigo e materiais didáticos.  
