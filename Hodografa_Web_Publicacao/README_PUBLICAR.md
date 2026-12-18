@@ -49,11 +49,11 @@ Em órbitas elípticas, o tempo mostrado como `t/T` é a fração de um período
 ## Observações e limites
 
 - Trata-se de um **protótipo funcional** para revisão didática, não de uma ferramenta validada experimentalmente.
-- Foi verificada a execução da interface em um navegador Chromium de teste, com dimensões de tela de notebook e celular; recomendamos confirmar o funcionamento no dispositivo real antes de usá-lo em aula.
+- Foi verificada a execução da interface em um navegador Chromium de teste, com dimensões de tela de notebook e celular; recomendamos confirmar o funcionamento no seu dispositivo de uso cotidiano.
 - Para abrir o HTML diretamente em celulares, há restrições diferentes por sistema operacional. A forma mais simples e consistente é **publicá-lo e abrir pelo link HTTPS**.
 - O modo offline da versão publicada depende de `service workers`, que precisam de HTTPS (o GitHub Pages fornece HTTPS).
 - O simulador não contém serviços remotos, rastreadores ou bibliotecas por CDN.
 
 ## Artigo e citação
 
-Artigo de referência: *A Hodógrafa de Hamilton como Ferramenta Didática para o Ensino de Mecânica Orbital e Analítica* — M. S. H. Costa. A citação e a versão dos materiais devem ser revisadas antes do depósito definitivo no Zenodo.
+Artigo de referência: *A Hodógrafa de Hamilton como Ferramenta Didática para o Ensino de Mecânica Orbital e Analítica* — M. S. H. Costa. 
