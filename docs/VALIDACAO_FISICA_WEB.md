@@ -40,8 +40,5 @@ Data, dispositivo, navegador, resultado e URL publicada: a registrar pelo autor.
 
 ## Versionamento
 
-Preservar o notebook original como versão histórica: seu p fixo implica mu variável quando Rh varia. A versão web usa mu fixo. O DOI da versão exata a ser citada deve ser confirmado no Zenodo; não confundir versão específica e DOI de todas as versões. Não foram realizadas alterações no código do simulador.
+Preservar o notebook original como versão histórica: seu p fixo implica mu variável quando Rh varia. A versão web usa mu fixo.
 
-## Registro de revisão editorial — 19/12/2026
-
-A inclusão dos créditos dos autores do artigo na interface e a atualização do identificador de cache não alteraram as funções físico-matemáticas. A verificação automatizada foi repetida na cópia de trabalho (45/45 configurações, 13.545 pontos, 2.525 amostras temporais), com os mesmos resultados numéricos registrados acima. Novo blob Git do HTML: `e37215d3e008e79f544a1efe5ce56aec6c58de18`. A homologação de interface e cache em dispositivos reais permanece separada desses testes.
